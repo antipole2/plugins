@@ -21,5 +21,5 @@ See help menu ? for documentation details
   <target-version>13</target-version>
   <target-arch>arm64</target-arch>
   <tarball-url> https://dl.cloudsmith.io/public/opencpn/javascript-beta/raw/names/javascript-v4.1-beta-f-debian-arm64-A64-13-tarball/versions/v4.1-beta-f/javascript-v4.1-beta-f_debian-arm64-13-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 20cd0e7b1be9a281429cc7f168e54d210cc8a869a20438ddf6fc6b1b40dc74be </tarball-checksum>
+  <tarball-checksum> 4754f92e8fe5f589eefd97adb2cf72b8ece646dcd5b3c0b1068280821653c6e8 </tarball-checksum>
 </plugin>
