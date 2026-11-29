@@ -21,5 +21,5 @@ See help menu ? for documentation details
   <target-version>14</target-version>
   <target-arch>x86_64</target-arch>
   <tarball-url> https://dl.cloudsmith.io/public/opencpn/javascript-beta/raw/names/javascript-v4.1-beta-f-debian-x86_64-14-tarball/versions/v4.1-beta-f/javascript-v4.1-beta-f_debian-x86_64-14-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 2c0dfc14c056976f603aa2496d33aae819f85b552970949c5478644311a75f35 </tarball-checksum>
+  <tarball-checksum> 25d63bbdea644aa7bdc40ebe331414bc8ac3a6c2f97658307a5e97d8c09cb284 </tarball-checksum>
 </plugin>
