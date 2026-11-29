@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/antipole2/JavaScript_pi/7751 -->
+<!-- https://circleci.com/gh/antipole2/JavaScript_pi/7768 -->
 <plugin version="1">
   <name> javascript </name>
   <version> v4.1-beta-f </version>
@@ -21,5 +21,5 @@ See help menu ? for documentation details
   <target-version>10</target-version>
   <target-arch>arm64;x86_64</target-arch>
   <tarball-url> https://dl.cloudsmith.io/public/opencpn/javascript-beta/raw/names/javascript-v4.1-beta-f-darwin-wx32-universal-10-tarball/versions/v4.1-beta-f/javascript-v4.1-beta-f_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 5a8c05f8c1caa93983734bce4776b673560ef07cd8065a0dd5bf4a6d20ef994f </tarball-checksum>
+  <tarball-checksum> 1ea4f39abb9963eef223f719248576d096208b96ff47838850fd5def91c7871a </tarball-checksum>
 </plugin>
