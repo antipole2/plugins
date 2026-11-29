@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/antipole2/JavaScript_pi/7755 -->
+<!-- https://circleci.com/gh/antipole2/JavaScript_pi/7764 -->
 <plugin version="1">
   <name> javascript </name>
   <version> v4.1-beta-f </version>
@@ -21,5 +21,5 @@ See help menu ? for documentation details
   <target-version>25.08</target-version>
   <target-arch>aarch64</target-arch>
   <tarball-url> https://dl.cloudsmith.io/public/opencpn/javascript-beta/raw/names/javascript-v4.1-beta-f-flatpak-aarch64-A64-25.08-tarball/versions/v4.1-beta-f/javascript-v4.1-beta-f_flatpak-aarch64-25.08-aarch64.tar.gz </tarball-url>
-  <tarball-checksum> aabc64fe193841b0f31aed34e4373a7e4aa1e8ee2ee97b49bc82290bb1390390 </tarball-checksum>
+  <tarball-checksum> 07ec001d8d3ad6daaf3ec6ca55be901d1733ec1bf1c150db157d1de4fda93f76 </tarball-checksum>
 </plugin>
