@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/antipole2/JavaScript_pi/7738 -->
+<!-- https://circleci.com/gh/antipole2/JavaScript_pi/7799 -->
 <plugin version="1">
   <name> javascript </name>
-  <version> 4.1.0-beta+7738.697cbbd </version>
+  <version> 4.1.0-beta+7799.0b7663b </version>
   <release> 0 </release>
   <summary> Run JavaScripts in the plugin </summary>
 
@@ -20,6 +20,6 @@ See help menu ? for documentation details
   <target>flatpak-aarch64</target>
   <target-version>26.08</target-version>
   <target-arch>aarch64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/javascript-alpha/raw/names/javascript-4.1-flatpak-aarch64-A64-26.08-tarball/versions/4.1.0-beta+7738.697cbbd/javascript-4.1.0-beta+7738.697cbbd_flatpak-aarch64-26.08-aarch64.tar.gz </tarball-url>
-  <tarball-checksum> 5f6b1cf14881ce30998abcebc8f31a9552a31c9e1954227667043cb5797187cb </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/javascript-alpha/raw/names/javascript-4.1-flatpak-aarch64-A64-26.08-tarball/versions/4.1.0-beta+7799.0b7663b/javascript-4.1.0-beta+7799.0b7663b_flatpak-aarch64-26.08-aarch64.tar.gz </tarball-url>
+  <tarball-checksum> f5c21209e12a331a1ae44b31e037888249edb681e02c8769e6f43399526d7294 </tarball-checksum>
 </plugin>
