@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://ci.appveyor.com/project/antipole2/javascript-pi/builds/55362331 -->
+<!-- https://ci.appveyor.com/project/antipole2/javascript-pi/builds/55362332 -->
 <plugin version="1">
   <name> javascript </name>
   <version> v4.1b </version>
@@ -21,5 +21,5 @@ See help menu ? for documentation details
   <target-version>10</target-version>
   <target-arch>x86</target-arch>
   <tarball-url> https://dl.cloudsmith.io/public/opencpn/javascript-prod/raw/names/javascript-v4.1b-msvc-wx32-10-tarball/versions/v4.1b/javascript-v4.1b_msvc-wx32-10-x86.tar.gz </tarball-url>
-  <tarball-checksum> ff0d7a5f84bb357de83584ea862f8876f650d30cc887755ad3fb317340ba7490 </tarball-checksum>
+  <tarball-checksum> d08a8ae7ec57f26bae4d547652774b448830e8ae91c9f605b75aaa8e5a75aa81 </tarball-checksum>
 </plugin>
